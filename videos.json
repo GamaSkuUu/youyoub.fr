@@ -3,13 +3,20 @@
     {
       "titre": "Paris-Tokyo en classe éco avec Japan Airlines",
       "url": "https://www.instagram.com/reel/DgpTr4uoh1F/",
-      "stats": { "commentaires": 70 },
+      "stats": {
+        "vues": "90 000+",
+        "commentaires": 70
+      },
       "maj": "20 décembre 2026"
     },
     {
       "titre": "Le musée de Japan Airlines",
       "url": "https://www.instagram.com/reel/DhDA1zkt47v/",
-      "stats": { "likes": 6872, "commentaires": 57 },
+      "stats": {
+        "vues": "160 000+",
+        "likes": 6872,
+        "commentaires": 57
+      },
       "maj": "20 décembre 2026"
     }
   ]
