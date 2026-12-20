@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>YouYoub · Japon, voyage &amp; food halal</title>
-<meta name="description" content="YouYoub : le Japon en vrai, voyages, bons plans et food halal. Retrouvez mes vidéos Instagram, TikTok et YouTube, et la carte allergènes &amp; halal à montrer au Japon.">
+<meta name="description" content="YouYoub : le Japon en vrai, voyages, bons plans et food halal. Retrouvez mes vidéos Instagram, dont ma collaboration avec Japan Airlines.">
 <meta property="og:title" content="YouYoub · Japon, voyage & food halal">
-<meta property="og:description" content="Mes dernières vidéos et la carte allergènes & halal à montrer au restaurant au Japon.">
+<meta property="og:description" content="Mes vidéos Instagram, dont ma collaboration avec Japan Airlines.">
 <meta property="og:url" content="https://youyoub.fr">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
@@ -63,6 +63,12 @@
   .row .ja{font-family:'Noto Sans JP',sans-serif;font-size:22px;font-weight:700}
   .row .ro{color:var(--muted);font-size:15px}
   @media (max-width:640px){.row{grid-template-columns:1fr 1fr}.row .ro{grid-column:2}.row.head .h-ro{display:none}nav{display:none}}
+  .collab{display:flex;flex-direction:column;gap:6px;margin:0 0 24px;padding:20px 22px;border-radius:18px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red)}
+  .tag{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--red);background:var(--red-soft);padding:4px 10px;border-radius:999px}
+  .collab h3{font-size:24px;margin:4px 0 0;line-height:1.2}
+  .collab p{margin:0;color:var(--muted)}
+  .vid h4{font-size:17px;margin:0 0 10px}
+  .more{margin-top:24px}
   footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 </style>
 </head>
@@ -72,9 +78,8 @@
   <div class="wrap">
     <a class="logo" href="#">You<span>Youb</span></a>
     <nav aria-label="Menu">
-      <a href="#reseaux">Réseaux</a>
       <a href="#videos">Vidéos</a>
-      <a href="#allergenes">Allergènes &amp; halal</a>
+      <a href="#reseaux">Réseaux</a>
     </nav>
   </div>
 </header>
@@ -91,9 +96,27 @@
       <a class="btn" href="https://www.tiktok.com/@youyoub.fr" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.7 2.4 4.5 5 4.8"/></svg>
         TikTok</a>
-      <a class="btn" href="#allergenes">Carte allergènes &amp; halal</a>
     </div>
   </div>
+
+  <section id="videos">
+    <div class="wrap">
+      <h2>Mes vidéos</h2>
+      <p class="lead">À regarder directement sur Instagram.</p>
+
+      <div class="collab">
+        <span class="tag">Collaboration</span>
+        <h3>En collaboration avec Japan Airlines</h3>
+        <p>Une série de vidéos réalisée avec Japan Airlines.</p>
+      </div>
+
+      <div class="embeds" id="ig-list"><div class="empty">Chargement des vidéos…</div></div>
+
+      <div class="more">
+        <a class="btn" href="https://www.instagram.com/youyoub.fr/" target="_blank" rel="noopener">Voir toutes mes vidéos sur Instagram →</a>
+      </div>
+    </div>
+  </section>
 
   <section id="reseaux">
     <div class="wrap">
@@ -113,76 +136,7 @@
     </div>
   </section>
 
-  <section id="videos">
-    <div class="wrap">
-      <h2>Dernières vidéos</h2>
-      <p class="lead">Mes dernières publications sur chaque réseau.</p>
 
-      <div class="net">
-        <h3>Instagram <a href="https://www.instagram.com/youyoub.fr/" target="_blank" rel="noopener">Voir le profil →</a></h3>
-        <div class="embeds" id="ig-list"><div class="empty">Chargement des vidéos…</div></div>
-      </div>
-
-      <div class="net">
-        <h3>TikTok <a href="https://www.tiktok.com/@youyoub.fr" target="_blank" rel="noopener">Voir le profil →</a></h3>
-        <div class="embeds" id="tt-list"><div class="empty">Chargement des vidéos…</div></div>
-      </div>
-
-      <div class="net">
-        <h3>YouTube</h3>
-        <div class="empty">La chaîne YouTube arrive bientôt.</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="allergenes">
-    <div class="wrap">
-      <h2>Allergènes &amp; halal au Japon</h2>
-      <p class="lead">Montrez cette page au restaurant ou au konbini : les mots sont écrits en japonais, avec la prononciation.</p>
-      <p class="note">Ce guide aide à se faire comprendre, mais ne remplace pas un avis médical. En cas d'allergie grave, vérifiez toujours avec le personnel et lisez les étiquettes.</p>
-
-      <h3 class="sub">Phrases à montrer</h3>
-      <div class="phrases">
-        <div class="phrase"><div class="ja">豚肉とアルコールは食べられません。</div><div class="ro">Butaniku to arukōru wa taberaremasen.</div><div class="fr">Je ne peux pas manger de porc ni d'alcool.</div></div>
-        <div class="phrase"><div class="ja">これに豚肉は入っていますか？</div><div class="ro">Kore ni butaniku wa haitte imasu ka ?</div><div class="fr">Est-ce qu'il y a du porc dedans ?</div></div>
-        <div class="phrase"><div class="ja">〇〇のアレルギーがあります。</div><div class="ro">… no arerugī ga arimasu.</div><div class="fr">Je suis allergique à … (montrez le mot ci-dessous).</div></div>
-        <div class="phrase"><div class="ja">ハラール料理はありますか？</div><div class="ro">Harāru ryōri wa arimasu ka ?</div><div class="fr">Avez-vous des plats halal ?</div></div>
-      </div>
-
-      <h3 class="sub">Halal : ce qu'il faut repérer</h3>
-      <div class="table" role="table" aria-label="Ingrédients non halal">
-        <div class="row head" role="row"><span>En français</span><span>En japonais</span><span class="h-ro">Prononciation</span></div>
-        <div class="row" role="row"><span>Porc</span><span class="ja">豚肉</span><span class="ro">butaniku</span></div>
-        <div class="row" role="row"><span>Bouillon de porc (ramen)</span><span class="ja">豚骨</span><span class="ro">tonkotsu</span></div>
-        <div class="row" role="row"><span>Saindoux</span><span class="ja">ラード</span><span class="ro">rādo</span></div>
-        <div class="row" role="row"><span>Extrait de porc</span><span class="ja">ポークエキス</span><span class="ro">pōku ekisu</span></div>
-        <div class="row" role="row"><span>Gélatine</span><span class="ja">ゼラチン</span><span class="ro">zerachin</span></div>
-        <div class="row" role="row"><span>Alcool</span><span class="ja">アルコール</span><span class="ro">arukōru</span></div>
-        <div class="row" role="row"><span>Saké / saké de cuisine</span><span class="ja">酒・料理酒</span><span class="ro">sake · ryōrishu</span></div>
-        <div class="row" role="row"><span>Mirin (vin de riz sucré)</span><span class="ja">みりん</span><span class="ro">mirin</span></div>
-      </div>
-
-      <h3 class="sub">Les 14 allergènes</h3>
-      <div class="table" role="table" aria-label="Allergènes en japonais">
-        <div class="row head" role="row"><span>En français</span><span>En japonais</span><span class="h-ro">Prononciation</span></div>
-        <div class="row" role="row"><span>Gluten (blé)</span><span class="ja">小麦</span><span class="ro">komugi</span></div>
-        <div class="row" role="row"><span>Crustacés (crevette, crabe)</span><span class="ja">えび・かに</span><span class="ro">ebi · kani</span></div>
-        <div class="row" role="row"><span>Œufs</span><span class="ja">卵</span><span class="ro">tamago</span></div>
-        <div class="row" role="row"><span>Poisson</span><span class="ja">魚</span><span class="ro">sakana</span></div>
-        <div class="row" role="row"><span>Arachides</span><span class="ja">落花生</span><span class="ro">rakkasei (pīnattsu)</span></div>
-        <div class="row" role="row"><span>Soja</span><span class="ja">大豆</span><span class="ro">daizu</span></div>
-        <div class="row" role="row"><span>Lait</span><span class="ja">乳・牛乳</span><span class="ro">nyū · gyūnyū</span></div>
-        <div class="row" role="row"><span>Fruits à coque</span><span class="ja">ナッツ類</span><span class="ro">nattsu-rui</span></div>
-        <div class="row" role="row"><span>Céleri</span><span class="ja">セロリ</span><span class="ro">serori</span></div>
-        <div class="row" role="row"><span>Moutarde</span><span class="ja">からし</span><span class="ro">karashi</span></div>
-        <div class="row" role="row"><span>Sésame</span><span class="ja">ごま</span><span class="ro">goma</span></div>
-        <div class="row" role="row"><span>Sulfites</span><span class="ja">亜硫酸塩</span><span class="ro">aryūsan-en</span></div>
-        <div class="row" role="row"><span>Lupin</span><span class="ja">ルピナス</span><span class="ro">rupinasu</span></div>
-        <div class="row" role="row"><span>Mollusques</span><span class="ja">貝類・いか・たこ</span><span class="ro">kairui · ika · tako</span></div>
-      </div>
-      <p class="lead">Au Japon, le sarrasin des nouilles soba (そば) est aussi un allergène courant, signalé sur les étiquettes.</p>
-    </div>
-  </section>
 </main>
 
 <footer>
@@ -190,48 +144,54 @@
 </footer>
 
 <script>
-// Les dernières vidéos viennent de videos.json (liens à mettre à jour).
+// Les vidéos viennent de videos.json : { "titre": "...", "url": "lien Instagram" }
 fetch('videos.json', {cache: 'no-store'})
   .then(function (r) { return r.json(); })
-  .then(function (data) {
-    fill('ig-list', data.instagram || [], 'instagram');
-    fill('tt-list', data.tiktok || [], 'tiktok');
-  })
-  .catch(function () {
-    fill('ig-list', [], 'instagram');
-    fill('tt-list', [], 'tiktok');
-  });
+  .then(function (data) { fill(data.instagram || []); })
+  .catch(function () { fill([]); });
 
-function fill(id, urls, kind) {
-  var box = document.getElementById(id);
+function fill(items) {
+  var box = document.getElementById('ig-list');
   box.innerHTML = '';
-  if (!urls.length) {
-    box.innerHTML = '<div class="empty">Les dernières vidéos arrivent ici très bientôt.</div>';
+  if (!items.length) {
+    box.innerHTML = '<div class="empty">Les vidéos arrivent ici très bientôt.</div>';
     return;
   }
-  urls.slice(0, 3).forEach(function (url) {
-    var q = document.createElement('blockquote');
-    if (kind === 'instagram') {
-      q.className = 'instagram-media';
-      q.setAttribute('data-instgrm-permalink', url);
-      q.setAttribute('data-instgrm-version', '14');
-    } else {
-      var m = url.match(/video\/(\d+)/);
-      q.className = 'tiktok-embed';
-      q.setAttribute('cite', url);
-      if (m) q.setAttribute('data-video-id', m[1]);
-      q.appendChild(document.createElement('section'));
+  var hasEmbed = false;
+  items.forEach(function (item) {
+    if (typeof item === 'string') item = { url: item };
+    var card = document.createElement('div');
+    card.className = 'vid';
+    if (item.titre) {
+      var t = document.createElement('h4');
+      t.textContent = item.titre;
+      card.appendChild(t);
     }
-    var a = document.createElement('a');
-    a.href = url; a.target = '_blank'; a.rel = 'noopener';
-    a.textContent = 'Voir la vidéo';
-    if (kind === 'instagram') q.appendChild(a); else q.querySelector('section').appendChild(a);
-    box.appendChild(q);
+    if (item.url) {
+      var q = document.createElement('blockquote');
+      q.className = 'instagram-media';
+      q.setAttribute('data-instgrm-permalink', item.url);
+      q.setAttribute('data-instgrm-version', '14');
+      var a = document.createElement('a');
+      a.href = item.url; a.target = '_blank'; a.rel = 'noopener';
+      a.textContent = 'Voir la vidéo sur Instagram';
+      q.appendChild(a);
+      card.appendChild(q);
+      hasEmbed = true;
+    } else {
+      var e = document.createElement('div');
+      e.className = 'empty';
+      e.textContent = 'Vidéo bientôt en ligne.';
+      card.appendChild(e);
+    }
+    box.appendChild(card);
   });
-  var s = document.createElement('script');
-  s.async = true;
-  s.src = kind === 'instagram' ? 'https://www.instagram.com/embed.js' : 'https://www.tiktok.com/embed.js';
-  document.body.appendChild(s);
+  if (hasEmbed) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.instagram.com/embed.js';
+    document.body.appendChild(s);
+  }
 }
 </script>
 </body>

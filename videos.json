@@ -1,8 +1,7 @@
 {
-  "instagram": [],
-  "tiktok": [
-    "https://www.tiktok.com/@youyoub.fr/video/7718805481849965863",
-    "https://www.tiktok.com/@youyoub.fr/video/7717349962589293857",
-    "https://www.tiktok.com/@youyoub.fr/video/7711789283144699169"
+  "instagram": [
+    { "titre": "La classe éco de Japan Airlines", "url": "" },
+    { "titre": "Visite de l'aéroport Paris-Charles de Gaulle", "url": "" },
+    { "titre": "Le musée de Japan Airlines", "url": "" }
   ]
 }
