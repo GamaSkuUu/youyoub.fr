@@ -67,7 +67,16 @@
   .tag{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--red);background:var(--red-soft);padding:4px 10px;border-radius:999px}
   .collab h3{font-size:24px;margin:4px 0 0;line-height:1.2}
   .collab p{margin:0;color:var(--muted)}
-  .vid h4{font-size:17px;margin:0 0 10px}
+  .vlist{display:flex;flex-direction:column;gap:28px}
+  .vid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;align-items:start}
+  .vid .media blockquote{margin:0!important;min-width:0!important;max-width:100%!important}
+  .vid h4{font-size:22px;line-height:1.25;margin:0 0 16px;letter-spacing:-.01em}
+  .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .stat{padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+  .stat b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.02em}
+  .stat span{color:var(--muted);font-size:14px}
+  .stats-note{color:var(--muted);font-size:13px;margin:12px 0 0}
+  @media (max-width:720px){.vid{grid-template-columns:1fr;gap:16px}.vid .info{order:-1}}
   .more{margin-top:24px}
   footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 </style>
@@ -110,7 +119,7 @@
         <p>Une série de vidéos réalisée avec Japan Airlines.</p>
       </div>
 
-      <div class="embeds" id="ig-list"><div class="empty">Chargement des vidéos…</div></div>
+      <div class="vlist" id="ig-list"><div class="empty">Chargement des vidéos…</div></div>
 
       <div class="more">
         <a class="btn" href="https://www.instagram.com/youyoub.fr/" target="_blank" rel="noopener">Voir toutes mes vidéos sur Instagram →</a>
@@ -158,15 +167,14 @@ function fill(items) {
     return;
   }
   var hasEmbed = false;
+  var labels = [['vues', 'vues'], ['likes', 'likes'], ['commentaires', 'commentaires'], ['partages', 'partages']];
   items.forEach(function (item) {
     if (typeof item === 'string') item = { url: item };
     var card = document.createElement('div');
     card.className = 'vid';
-    if (item.titre) {
-      var t = document.createElement('h4');
-      t.textContent = item.titre;
-      card.appendChild(t);
-    }
+
+    var media = document.createElement('div');
+    media.className = 'media';
     if (item.url) {
       var q = document.createElement('blockquote');
       q.className = 'instagram-media';
@@ -176,14 +184,46 @@ function fill(items) {
       a.href = item.url; a.target = '_blank'; a.rel = 'noopener';
       a.textContent = 'Voir la vidéo sur Instagram';
       q.appendChild(a);
-      card.appendChild(q);
+      media.appendChild(q);
       hasEmbed = true;
     } else {
       var e = document.createElement('div');
       e.className = 'empty';
       e.textContent = 'Vidéo bientôt en ligne.';
-      card.appendChild(e);
+      media.appendChild(e);
     }
+
+    var info = document.createElement('div');
+    info.className = 'info';
+    if (item.titre) {
+      var t = document.createElement('h4');
+      t.textContent = item.titre;
+      info.appendChild(t);
+    }
+    var st = item.stats || {};
+    var grid = document.createElement('div');
+    grid.className = 'stats';
+    labels.forEach(function (l) {
+      if (st[l[0]] === undefined || st[l[0]] === null || st[l[0]] === '') return;
+      var d = document.createElement('div');
+      d.className = 'stat';
+      var b = document.createElement('b');
+      b.textContent = typeof st[l[0]] === 'number' ? st[l[0]].toLocaleString('fr-FR') : st[l[0]];
+      var sp = document.createElement('span');
+      sp.textContent = l[1];
+      d.appendChild(b); d.appendChild(sp);
+      grid.appendChild(d);
+    });
+    if (grid.children.length) info.appendChild(grid);
+    if (item.maj) {
+      var n = document.createElement('p');
+      n.className = 'stats-note';
+      n.textContent = 'Chiffres au ' + item.maj + '.';
+      info.appendChild(n);
+    }
+
+    card.appendChild(media);
+    card.appendChild(info);
     box.appendChild(card);
   });
   if (hasEmbed) {

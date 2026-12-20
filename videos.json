@@ -1,7 +1,16 @@
 {
   "instagram": [
-    { "titre": "Paris-Tokyo en classe éco avec Japan Airlines", "url": "https://www.instagram.com/reel/DgpTr4uoh1F/" },
-    { "titre": "Visite de l'aéroport Paris-Charles de Gaulle", "url": "https://www.instagram.com/reel/Dg7SvpaoMUL/" },
-    { "titre": "Le musée de Japan Airlines", "url": "https://www.instagram.com/reel/DhDA1zkt47v/" }
+    {
+      "titre": "Paris-Tokyo en classe éco avec Japan Airlines",
+      "url": "https://www.instagram.com/reel/DgpTr4uoh1F/",
+      "stats": { "commentaires": 70 },
+      "maj": "20 décembre 2026"
+    },
+    {
+      "titre": "Le musée de Japan Airlines",
+      "url": "https://www.instagram.com/reel/DhDA1zkt47v/",
+      "stats": { "likes": 6872, "commentaires": 57 },
+      "maj": "20 décembre 2026"
+    }
   ]
 }
